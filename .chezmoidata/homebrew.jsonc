@@ -3,8 +3,7 @@
     // @type <string>[]
     "taps": [
       // Keep formatted as single item per line
-      "FelixKratz/formulae",
-      "supabase/tap"
+      "FelixKratz/formulae"
     ],
 
     // @type { name: <string>, restart_service?: <boolean>, os?: <mac|linux> }[]
