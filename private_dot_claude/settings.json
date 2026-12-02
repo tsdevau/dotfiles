@@ -2,21 +2,11 @@
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
   "cleanupPeriodDays": 365,
   "permissions": {
-    "allow": [
-      "mcp__context7__get-library-docs",
-      "mcp__context7__resolve-library-id",
-      "Bash(grep :*)"
-    ],
+    "allow": ["mcp__context7__get-library-docs", "mcp__context7__resolve-library-id", "Bash(grep :*)"],
     "deny": [],
-    "defaultMode": "default"
+    "defaultMode": "auto"
   },
-  "enabledMcpjsonServers": [
-    "cloudflare",
-    "context7",
-    "duckduckgo",
-    "playwright",
-    "sequential-thinking"
-  ],
+  "enabledMcpjsonServers": ["cloudflare", "context7", "duckduckgo", "playwright", "sequential-thinking"],
   "feedbackSurveyState": {
     "lastShownTime": 1754085302137
   },
