@@ -78,7 +78,6 @@
   "[xml]": {
     "editor.defaultFormatter": "PrateekMahendrakar.prettyxml"
   },
-  "accessibility.verbosity.inlineChat": false,
   "astro.content-intellisense": true,
   "better-comments.tags": [
     {
@@ -138,10 +137,6 @@
       "tag": "+"
     }
   ],
-  "chat.agent.enabled": true,
-  "chat.editor.fontSize": 14,
-  "chat.editor.wordWrap": "on",
-  "chat.mcp.autostart": "never",
   "code-runner.enableAppInsights": false,
   "code-runner.executorMap": {
     "ahk": "autohotkey",
@@ -221,10 +216,8 @@
   "console-ninja.autoClearLogViewerOnFileChanges": false,
   "console-ninja.captureFunctions": true,
   "console-ninja.dateTimeFormat": "HH:mm:ss",
-  "console-ninja.featureSet": "Pro",
   "console-ninja.fontSize": 16,
   "console-ninja.outputMode": "In View",
-  "console-ninja.searchUrl": "https://www.google.com/search?udm=14&q={query}",
   "cSpell.customDictionaries": {
     "custom-dictionary-user": {
       "addWords": true,
@@ -266,7 +259,6 @@
   "diffEditor.maxComputationTime": 0,
   "diffEditor.renderSideBySide": true,
   "editor.accessibilitySupport": "off",
-  "editor.aiStats.enabled": true,
   "editor.bracketPairColorization.enabled": true,
   "editor.codeActionsOnSave": {
     "source.addMissingImports": "explicit",
@@ -324,6 +316,7 @@
     "vue": "html"
   },
   "eslint.enable": true,
+  "eslint.packageManager": "pnpm",
   "eslint.validate": [
     "astro",
     "html",
@@ -369,39 +362,6 @@
   "git.followTagsWhenSync": true,
   "git.path": "/opt/homebrew/bin/git",
   "git.suggestSmartCommit": false,
-  "github.copilot.chat.agent.thinkingTool": true,
-  "github.copilot.chat.codesearch.enabled": true,
-  "github.copilot.chat.commitMessageGeneration.instructions": [
-    {
-      "text": "Use Australian English spelling."
-    },
-    {
-      "text": "Use conventional commit message format."
-    },
-    {
-      "text": "Use only one of [ 'chore', 'ci', 'docs', 'feat', 'fix', 'perf', 'refactor', 'style', 'test', 'wip'] as the commit type."
-    },
-    {
-      "text": "Always include a scope."
-    },
-    {
-      "text": "Never use '!' or 'BREAKING CHANGE' in the commit message."
-    },
-    {
-      "text": "Avoid unnecessary adjectives (eg 'enhance', 'comprehensive', etc)."
-    },
-    {
-      "text": "Never use emojis."
-    }
-  ],
-  "github.copilot.chat.languageContext.typescript.enabled": true,
-  "github.copilot.enable": {
-    "*": true,
-    "markdown": true,
-    "plaintext": false,
-    "scminput": false
-  },
-  "github.copilot.nextEditSuggestions.enabled": true,
   "github.gitAuthentication": true,
   "github.gitProtocol": "ssh",
   "githubPullRequests.createOnPublishBranch": "never",
@@ -437,6 +397,7 @@
   "prettier.quoteProps": "consistent",
   "prettier.semi": false,
   "prettier.singleAttributePerLine": true,
+  "python.defaultInterpreterPath": "/usr/bin/python3",
   "redhat.telemetry.enabled": false,
   "remote.autoForwardPortsSource": "hybrid",
   "scm.defaultViewMode": "tree",
@@ -462,7 +423,6 @@
     ["tw\\(([^)]*)\\)", "tw"],
     ["twMerge\\(([^)]*)\\)", "twMerge"]
   ],
-  "telemetry.telemetryLevel": "crash",
   "template-string-converter.autoRemoveTemplateString": true,
   "template-string-converter.convertOutermostQuotes": true,
   "template-string-converter.validLanguages": [
@@ -494,7 +454,6 @@
   },
   "terminal.integrated.suggest.enabled": false,
   "versionlens.npm.caching.duration": 15,
-  "window.customTitleBarVisibility": "never",
   "window.newWindowProfile": "Default",
   "window.titleBarStyle": "native",
   "workbench.colorCustomizations": {
@@ -512,9 +471,8 @@
   "workbench.editor.tabActionLocation": "left",
   "workbench.editor.tabSizing": "fit",
   "workbench.iconTheme": "catppuccin-mocha",
-  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "workbench.preferredDarkColorTheme": "Catppuccin by tpsTech Mocha",
   "workbench.startupEditor": "none",
   "workbench.tree.indent": 16,
-  "workbench.tree.renderIndentGuides": "always",
-  "workbench.preferredDarkColorTheme": "Catppuccin by tpsTech Mocha"
+  "workbench.tree.renderIndentGuides": "always"
 }
