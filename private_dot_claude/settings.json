@@ -6,9 +6,40 @@
     "deny": [],
     "defaultMode": "auto"
   },
-  "enabledMcpjsonServers": ["cloudflare", "context7", "duckduckgo", "playwright", "sequential-thinking"],
+  "enabledMcpjsonServers": ["cloudflare", "context7", "sequential-thinking"],
   "feedbackSurveyState": {
     "lastShownTime": 1754085302137
   },
-  "skipDangerousModePermissionPrompt": true
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "autoCompactWindow": "auto"
+    },
+    "claude-sonnet-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5-2": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-haiku-5-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5-1": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-sonnet-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-fable-5": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-8": {
+      "autoCompactWindow": 1000000
+    },
+    "claude-opus-4-7": {
+      "autoCompactWindow": 1000000
+    }
+  }
 }
