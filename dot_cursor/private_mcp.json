@@ -1,0 +1,32 @@
+{
+  "mcpServers": {
+    "apple-mcp": {
+      "args": ["@dhravya/apple-mcp"],
+      "command": "bunx"
+    },
+    "cloudflare": {
+      "type": "http",
+      "url": "https://docs.mcp.cloudflare.com/mcp"
+    },
+    "console-ninja": {
+      "args": ["-y", "-c", "node ~/.console-ninja/mcp/"],
+      "command": "npx"
+    },
+    "context7": {
+      "args": ["@upstash/context7-mcp@latest"],
+      "command": "bunx"
+    },
+    "playwright": {
+      "args": ["@playwright/mcp@latest"],
+      "command": "bunx"
+    },
+    "sequential-thinking": {
+      "args": ["@modelcontextprotocol/server-sequential-thinking"],
+      "command": "bunx"
+    },
+    "wallaby": {
+      "args": ["-y", "-c", "node ~/.wallaby/mcp/"],
+      "command": "npx"
+    }
+  }
+}
