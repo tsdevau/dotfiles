@@ -1,9 +1,10 @@
 {
   "editors": {
     // Change this for vscode, cursor, windsurf, zed, etc.
-    "gui": "cursor --classic",
+    "gui": "cursor",
+    "gui_mode": "cursor --classic",
     "tui": "hx",
-    "visual": "cursor --classic --wait"
+    "visual": "cursor --wait"
   },
   "language": "en_AU.UTF-8",
   "user": {
