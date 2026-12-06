@@ -54,10 +54,6 @@ brew bundle --file "$BREWFILE"
 log_info "Cleaning up unused Brewfile packages..."
 brew bundle cleanup --file "$BREWFILE" --force
 
-# Upgrade all dependency packages
-log_info "Upgrading installed packages..."
-brew upgrade
-
 # Clean up Homebrew
 log_info "Running brew cleanup..."
 brew cleanup
