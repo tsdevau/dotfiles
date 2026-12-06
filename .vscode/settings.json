@@ -30,6 +30,7 @@
     "*profile.tmpl": "shellscript",
     "*zshenv.tmpl": "shellscript",
     "*zshrc.tmpl": "shellscript",
+    "Brewfile.tmpl": "ruby",
     "brewfile.tmpl": "ruby",
     "config.tmpl": "properties"
   }
