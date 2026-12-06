@@ -6,11 +6,11 @@ tap {{ . | quote }}, trusted: true
 {{- end }}
 
 {{- range .homebrew.formulae }}
-brew {{ .name | quote }}{{if hasKey . "os" }} if OS.{{- .os -}}?{{ end }}{{ if and .restart_service (not (hasPrefix (env "HOME") "/Volumes/")) }}, restart_service: :changed{{ end }}{{ if .head }}, args: ["HEAD"]{{ end }}
+brew {{ .name | quote }}{{ if hasKey . "os" }} if OS.{{- .os -}}?{{ end }}{{ if and (hasKey . "restart_service") .restart_service (not (hasPrefix (env "HOME") "/Volumes/")) }}, restart_service: :changed{{ end }}{{ if and (hasKey . "head") .head }}, args: ["HEAD"]{{ end }}
 {{- end }}
 
 {{- range .homebrew.casks }}
-cask {{ .name | quote }}{{if hasKey . "os" }} if OS.{{- .os -}}?{{ end }}{{ if .greedy }}, greedy: true{{ end }}
+cask {{ .name | quote }}{{ if hasKey . "os" }} if OS.{{- .os -}}?{{ end }}{{ if and (hasKey . "greedy") .greedy }}, greedy: true{{ end }}
 {{- end }}
 
 {{- range .mas.apps }}
