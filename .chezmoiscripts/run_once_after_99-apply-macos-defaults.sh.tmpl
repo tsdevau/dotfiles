@@ -1,4 +1,9 @@
 #!/usr/bin/env bash
 # Applies macOS defaults whenever executable_macos-defaults.sh.tmpl (or shared logging) changes.
 
+{{ includeTemplate "script-logging.sh" }}
+
+# Load most current shell environment prior to running the script.
+source "${HOME}/.config/env/exports.sh" >/dev/null 2>&1
+
 {{ includeTemplate "private_dot_config/macos/executable_macos-defaults.sh.tmpl" | trimPrefix "#!/usr/bin/env bash\n" }}

@@ -2,6 +2,9 @@
 
 {{ includeTemplate "script-logging.sh" }}
 
+# Load most current shell environment prior to running the script.
+source "${HOME}/.config/env/exports.sh" >/dev/null 2>&1
+
 log_header "Development Environment Setup"
 
 # Check for bat cache and build it if required
