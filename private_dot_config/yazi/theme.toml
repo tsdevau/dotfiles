@@ -193,7 +193,7 @@ files = [
   { name = "copying", text = "", fg = "#f9e2af" },
   { name = "go.mod", text = "", fg = "#74c7ec" },
   { name = "lxqt.conf", text = "", fg = "#89b4fa" },
-  { name = "brewfile", text = "", fg = "#313244" },
+  { name = "Brewfile", text = "", fg = "#313244" },
   { name = "gulpfile.coffee", text = "", fg = "#f38ba8" },
   { name = ".dockerignore", text = "󰡨", fg = "#89b4fa" },
   { name = ".settings.json", text = "", fg = "#6c7086" },
