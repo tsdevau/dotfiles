@@ -19,6 +19,8 @@ export ZDOTDIR="$HOME/.config/zsh"
 export HOMEBREW_PREFIX="/opt/homebrew"
 # Disable the default upgrade/auto-update/greedy behavior for casks. Use individual --greedy flags for per cask override.
 export HOMEBREW_NO_UPGRADE_AUTO_UPDATES_CASKS=1
+# Set Homebrew Bundle File path
+export HOMEBREW_BUNDLE_FILE="${XDG_CONFIG_HOME}/homebrew/brewfile"
 
 # Set PATH
 if [[ -d "$HOMEBREW_PREFIX/bin" ]]; then
