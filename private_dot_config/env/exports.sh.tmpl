@@ -21,6 +21,8 @@ export HOMEBREW_PREFIX="/opt/homebrew"
 export HOMEBREW_NO_UPGRADE_AUTO_UPDATES_CASKS=1
 # Set Homebrew Bundle File path
 export HOMEBREW_BUNDLE_FILE="${XDG_CONFIG_HOME}/homebrew/Brewfile"
+# Disable Homebrew Bundle cleanup for MAS apps to prevent removal of apps installed directly via the App Store.
+export HOMEBREW_BUNDLE_CLEANUP_NO_MAS=1
 
 # Set PATH
 if [[ -d "$HOMEBREW_PREFIX/bin" ]]; then
