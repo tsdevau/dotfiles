@@ -10,7 +10,7 @@ brew {{ .name | quote }}{{if hasKey . "os" }} if OS.{{- .os -}}?{{ end }}{{ if a
 {{- end }}
 
 {{- range .homebrew.casks }}
-cask {{ .name | quote }}{{if hasKey . "os" }} if OS.{{- .os -}}?{{ end }}{{ if hasKey . "head" }}, args: ["HEAD"]{{ end }}
+cask {{ .name | quote }}{{if hasKey . "os" }} if OS.{{- .os -}}?{{ end }}{{ if hasKey . "greedy" }}, greedy: true{{ end }}
 {{- end }}
 
 {{- range .mas.apps }}
