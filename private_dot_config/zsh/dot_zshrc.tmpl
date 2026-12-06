@@ -13,7 +13,7 @@ setopt EXTENDED_HISTORY
 setopt HIST_FIND_NO_DUPS
 setopt HIST_IGNORE_DUPS
 
-# Set any additional environment variables not handled in zshenv
+# Set any additional ZSH-specific environment variables not handled in zshenv
 export HISTSIZE="1000000"
 export SAVEHIST="1000000"
 export HISTFILE="${XDG_STATE_HOME}/zsh_history"
@@ -39,6 +39,9 @@ fi
 autoload -Uz compinit
 compinit -d "${XDG_CACHE_HOME}/zsh/zcompdump"
 
+# Case-insensitive completion (rep → Repower, tp → TPS ...)
+zstyle ':completion:*' matcher-list '' 'm:{a-zA-Z}={A-Za-z}'
+
 # Initialize interactive shell commands
 if command -v carapace >/dev/null 2>&1; then
   source <(carapace _carapace zsh)
@@ -58,17 +61,17 @@ if command -v zoxide >/dev/null 2>&1; then
 fi
 
 # Initialize plugins
+if [[ -f "${XDG_CONFIG_HOME}/zsh/plugins/code-stats-zsh/codestats.plugin.zsh" ]]; then
+  source "${XDG_CONFIG_HOME}/zsh/plugins/code-stats-zsh/codestats.plugin.zsh"
+fi
+
 if [[ -f "${XDG_CONFIG_HOME}/zsh/plugins/fzf-tab/fzf-tab.plugin.zsh" ]]; then
   source "${XDG_CONFIG_HOME}/zsh/plugins/fzf-tab/fzf-tab.plugin.zsh"
 fi
 
-if [[ -f "${XDG_CONFIG_HOME}/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh" ]]; then
-  # source "${XDG_CONFIG_HOME}/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh"
-fi
-
-if [[ -f "${XDG_CONFIG_HOME}/zsh/plugins/code-stats-zsh/codestats.plugin.zsh" ]]; then
-  source "${XDG_CONFIG_HOME}/zsh/plugins/code-stats-zsh/codestats.plugin.zsh"
-fi
+# if [[ -f "${XDG_CONFIG_HOME}/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh" ]]; then
+#   # source "${XDG_CONFIG_HOME}/zsh/plugins/zsh-autosuggestions/zsh-autosuggestions.zsh"
+# fi
 
 if [[ -f "${XDG_CONFIG_HOME}/zsh/key-bindings.sh" ]]; then
   source "${XDG_CONFIG_HOME}/zsh/key-bindings.sh"
@@ -82,7 +85,7 @@ if [[ -f "${XDG_CONFIG_HOME}/zsh/plugins/zsh-history-substring-search/zsh-histor
   bindkey "^[[1;2${terminfo[kcud1]}" history-substring-search-down
 fi
 
-# Source ZSH Syntax Highlighting LAST!
+# Source ZSH Syntax Highlighting -- MUST SOURCE LAST!
 if [[ -f "${XDG_CONFIG_HOME}/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh" ]]; then
   source "${XDG_CONFIG_HOME}/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
   ZSH_HIGHLIGHT_HIGHLIGHTERS+=(main brackets line)
