@@ -1,5 +1,5 @@
 # style name or JSON path (default "auto")
-style: /Users/tpstech/.local/share/chezmoi/private_dot_config/private_glow/catppuccin-mocha.json
+style: /Users/tpstech/.local/share/chezmoi/dot_config/glow/catppuccin-mocha.json
 # mouse support (TUI-mode only)
 mouse: true
 # use pager to display markdown

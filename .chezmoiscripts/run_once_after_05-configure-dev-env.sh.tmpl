@@ -8,7 +8,7 @@ source "${HOME}/.config/env/exports.sh" >/dev/null 2>&1
 log_header "Development Environment Setup"
 
 # Check for bat cache and build it if required
-# bat config hash: {{ includeTemplate "private_dot_config/bat/config" | sha256sum }}
+# bat config hash: {{ includeTemplate "dot_config/bat/config" | sha256sum }}
 if command -v bat >/dev/null 2>&1; then
   log_info "Re-building bat cache..."
   command bat cache --build

@@ -54,13 +54,13 @@ This repository is organised to be modular and easy to navigate. Here's a breakd
 -   `.chezmoiignore`: Specifies files and directories that Chezmoi should ignore.
 -   `.chezmoidata/`: Contains JSONC files with data for templates, including package lists and user information.
 -   `.chezmoiscripts/`: Holds scripts that run at different stages of the `chezmoi apply` process.
--   `private_dot_config/`: The heart of the configuration, following the XDG specification. It contains settings for various applications.
+-   `dot_config/`: The heart of the configuration, following the XDG specification. It contains settings for various applications.
 -   `private_dot_ssh/`: Manages SSH configuration.
 -   `private_Library/`: Contains macOS-specific application support files and settings.
 
 ### Core Configuration Files
 
--   `private_dot_config/chezmoi/chezmoi.jsonc`: Main Chezmoi configuration, including Git auto-commit settings.
+-   `dot_config/chezmoi/private_chezmoi.jsonc`: Main Chezmoi configuration, including Git auto-commit settings.
 -   `.chezmoidata/data.jsonc`: General user data and editor preferences.
 -   `.chezmoidata/homebrew.jsonc`: Lists Homebrew taps, formulae, and casks.
 -   `.chezmoidata/mas.jsonc`: Lists Mac App Store applications to be installed.
