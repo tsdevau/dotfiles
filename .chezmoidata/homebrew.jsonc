@@ -91,20 +91,20 @@
       { "name": "1password-cli", "greedy": true },
       { "name": "antigravity" },
       { "name": "affinity" },
-      { "name": "alt-tab" },
+      // { "name": "alt-tab" }, // REPLACED BY Vorssaint
       { "name": "bazecor", "greedy": true },
       { "name": "claude" },
       { "name": "clop" }, // Image, video, audio optimisation
       { "name": "discord" },
       { "name": "display-pilot" },
-      { "name": "dropzone" },
+      // { "name": "dropzone" }, // REPLACED BY Vorssaint
       // { "name": "forel" }, // Folder sorting app like Hazel
       { "name": "66HEX/frame/frame" }, // GUI app for FFmpeg functions.
       { "name": "ghostty", "greedy": true },
       { "name": "google-chrome" },
       { "name": "google-gemini" },
       { "name": "grok-build-app" },
-      { "name": "hammerspoon" },
+      // { "name": "hammerspoon" }, // REPLACED BY Vorssaint
       { "name": "iina" },
       { "name": "insta360-link-controller" },
       { "name": "jump-desktop" },
