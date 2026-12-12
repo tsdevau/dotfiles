@@ -3,6 +3,7 @@
     // @type <string>[]
     "taps": [
       // Keep formatted as single item per line
+      "66HEX/frame",
       "FelixKratz/formulae"
     ],
 
@@ -93,9 +94,12 @@
       { "name": "alt-tab" },
       { "name": "bazecor", "greedy": true },
       { "name": "claude" },
+      { "name": "clop" }, // Image, video, audio optimisation
       { "name": "discord" },
       { "name": "display-pilot" },
       { "name": "dropzone" },
+      // { "name": "forel" }, // Folder sorting app like Hazel
+      { "name": "66HEX/frame/frame" }, // GUI app for FFmpeg functions.
       { "name": "ghostty", "greedy": true },
       { "name": "google-chrome" },
       { "name": "google-gemini" },
@@ -114,6 +118,7 @@
       { "name": "synology-drive" },
       { "name": "tableplus", "greedy": true },
       { "name": "telegram" },
+      { "name": "vorssaint" }, // Multiiple tools, window snapping, app switcher, system monitor, per-app audio mixer, clipboard history, etc.
       { "name": "whatsapp" },
       { "name": "wezterm", "greedy": true },
       { "name": "zerotier-one", "greedy": true },
