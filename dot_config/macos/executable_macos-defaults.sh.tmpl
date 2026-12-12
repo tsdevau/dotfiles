@@ -483,7 +483,7 @@ log_info "Applying application-specific preferences..."
 defaults write com.google.GeminiMacOS WebAutomaticSpellingCorrectionEnabled -bool false
 
 ####################################################################################################
-# Vorssaint Preferences                                                                             #
+# Vorssaint Preferences                                                                            #
 ####################################################################################################
 
 log_info "Applying Vorssaint preferences..."
@@ -494,6 +494,31 @@ defaults write com.vorssaint.utils switcherShortcut -string "command:48"
 defaults write com.vorssaint.utils switcherWindowShortcut -string "option:48"
 defaults write com.vorssaint.utils switcherAllWindowsShortcut -string "control+shift+option+command:48"
 defaults write com.vorssaint.utils switcherAllWindowsShortcut -string "0"
+
+# Apply Window Layout Preferences
+# Enable Window Layout Shortcuts
+defaults write com.vorssaint.utils windowLayoutShortcutsEnabled -string "1"
+# Set Window Layout Shortcuts
+defaults write com.vorssaint.utils windowLayoutShortcutBottom -string "control+option+shift:38"
+defaults write com.vorssaint.utils windowLayoutShortcutBottomLeft -string "control+option+shift:45"
+defaults write com.vorssaint.utils windowLayoutShortcutBottomRight -string "control+option+shift:47"
+defaults write com.vorssaint.utils windowLayoutShortcutCenter -string "control+option+shift:36"
+defaults write com.vorssaint.utils windowLayoutShortcutCenterHalf -string "control+option+shift:49"
+defaults write com.vorssaint.utils windowLayoutShortcutCenterThird -string "none"
+defaults write com.vorssaint.utils windowLayoutShortcutLeft -string "control+option+shift:4"
+defaults write com.vorssaint.utils windowLayoutShortcutLeftThird -string "none"
+defaults write com.vorssaint.utils windowLayoutShortcutLeftTwoThirds -string "none"
+defaults write com.vorssaint.utils windowLayoutShortcutMaximize -string "control+option+shift:3"
+defaults write com.vorssaint.utils windowLayoutShortcutNextDisplay -string "none"
+defaults write com.vorssaint.utils windowLayoutShortcutRestore -string "control+option+shift:53"
+defaults write com.vorssaint.utils windowLayoutShortcutRight -string "control+option+shift:37"
+defaults write com.vorssaint.utils windowLayoutShortcutRightThird -string "none"
+defaults write com.vorssaint.utils windowLayoutShortcutRightTwoThirds -string "none"
+defaults write com.vorssaint.utils windowLayoutShortcutTop -string "control+option+shift:40"
+defaults write com.vorssaint.utils windowLayoutShortcutTopLeft -string "control+option+shift:16"
+defaults write com.vorssaint.utils windowLayoutShortcutTopRight -string "control+option+shift:31"
+
+####################################################################################################
 
 log_done "macOS Defaults Configuration Complete"
 log_note "Some changes may require logging out or restarting for full effect."
