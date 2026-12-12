@@ -476,10 +476,24 @@ defaults write com.apple.commerce AutoUpdate -bool true
 log_info "Applying application-specific preferences..."
 
 # Change the default directory for Hammerspoon to use XDG_CONFIG_HOME
-defaults write org.hammerspoon.Hammerspoon MJConfigFile "${XDG_CONFIG_HOME:-$HOME/.config}/hammerspoon/init.lua"
+# REPLACED BY Vorssaint but keeping for reference if required to switch back
+# defaults write org.hammerspoon.Hammerspoon MJConfigFile "${XDG_CONFIG_HOME:-$HOME/.config}/hammerspoon/init.lua"
 
 # Disable annoying spelling corrections in Gemini Desktop Application
 defaults write com.google.GeminiMacOS WebAutomaticSpellingCorrectionEnabled -bool false
+
+####################################################################################################
+# Vorssaint Preferences                                                                             #
+####################################################################################################
+
+log_info "Applying Vorssaint preferences..."
+
+# Apply App and Window Switcher Preferences
+defaults write com.vorssaint.utils switcherTakeOverSystemShortcuts -string "1"
+defaults write com.vorssaint.utils switcherShortcut -string "command:48"
+defaults write com.vorssaint.utils switcherWindowShortcut -string "option:48"
+defaults write com.vorssaint.utils switcherAllWindowsShortcut -string "control+shift+option+command:48"
+defaults write com.vorssaint.utils switcherAllWindowsShortcut -string "0"
 
 log_done "macOS Defaults Configuration Complete"
 log_note "Some changes may require logging out or restarting for full effect."
