@@ -9,7 +9,7 @@
 		"isStandardView": false,
 		"isStandardViewSuperkeys": false,
 		"autoUpdate": true,
-		"version": "1.8.3"
+		"version": "1.13.0"
 	},
 	"neurons": [
 		{
@@ -718,6 +718,22 @@
 		}
 	],
 	"capabilities": {
-		"sk20": false
+		"sk20": true,
+		"lens": false,
+		"combos": false,
+		"autoshift": false,
+		"capsword": false
+	},
+	"lens": {
+		"enabled": false,
+		"opacity": 0.85,
+		"showUnderglow": false,
+		"layout": "us",
+		"layerNames": [],
+		"overlayMode": true,
+		"overlayAutoShow": true,
+		"overlayAutoShowDuration": 3000,
+		"resizeMode": false,
+		"migratedFromStandalone": true
 	}
 }
