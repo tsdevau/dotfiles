@@ -96,7 +96,7 @@
       { "name": "claude" },
       { "name": "clop" }, // Image, video, audio optimisation
       { "name": "discord" },
-      // { "name": "display-pilot" }, // Causes F-key conflicts for app shortcuts with brightness.
+      { "name": "display-pilot" },
       // { "name": "dropzone" }, // REPLACED by Vorssaint
       // { "name": "forel" }, // Folder sorting app like Hazel
       { "name": "66HEX/frame/frame" }, // GUI app for FFmpeg functions.
