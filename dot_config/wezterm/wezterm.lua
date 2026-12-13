@@ -344,23 +344,11 @@ config.keys = {
 }
 
 wezterm.on("gui-startup", function(cmd)
-	local cmd_args = { os.getenv("SHELL"), "-l", "-c", "yazi" }
-
-	if cmd then
-		cmd_args = cmd.args
-	end
-
-	local tab, _, window = wezterm.mux.spawn_window({
+	wezterm.mux.spawn_window({
 		workspace = "tsdevau",
 		cwd = wezterm.home_dir,
-		args = cmd_args,
+		args = cmd and cmd.args or nil,
 	})
-
-	window:spawn_tab({
-		cwd = wezterm.home_dir,
-	})
-
-	tab:activate()
 end)
 
 -- Tab bar init
