@@ -80,7 +80,7 @@
       { "name": "wget" },
       // { "name": "xdg-ninja", "head": true },
       { "name": "yaml-language-server" },
-      { "name": "yazi" },
+      // { "name": "yazi" },
       { "name": "yq" },
       { "name": "zoxide" }
     ],
@@ -96,7 +96,7 @@
       { "name": "claude" },
       { "name": "clop" }, // Image, video, audio optimisation
       { "name": "discord" },
-      { "name": "display-pilot" },
+      // { "name": "display-pilot" }, // Causes F-key conflicts for app shortcuts with brightness.
       // { "name": "dropzone" }, // REPLACED BY Vorssaint
       // { "name": "forel" }, // Folder sorting app like Hazel
       { "name": "66HEX/frame/frame" }, // GUI app for FFmpeg functions.
