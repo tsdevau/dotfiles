@@ -8,19 +8,19 @@
   // extension alone is not enough (extensionless files, plain text, etc.).
   // public.data is intentionally broad so generic blobs leave TextEdit.
   "contentTypes": [
+    ["com.apple.rtfd", "all"],
+    ["public.data", "all"],
+    ["public.html", "all"],
     ["public.plain-text", "all"],
-    ["public.text", "all"],
-    ["public.utf8-plain-text", "all"],
-    ["public.utf16-external-plain-text", "all"],
-    ["public.utf16-plain-text", "all"],
-    ["public.source-code", "all"],
+    ["public.rtf", "all"],
     ["public.script", "all"],
     ["public.shell-script", "all"],
+    ["public.source-code", "all"],
+    ["public.text", "all"],
     ["public.unix-executable", "all"],
-    ["public.data", "all"],
-    ["public.rtf", "all"],
-    ["com.apple.rtfd", "all"],
-    ["public.html", "all"],
+    ["public.utf16-external-plain-text", "all"],
+    ["public.utf16-plain-text", "all"],
+    ["public.utf8-plain-text", "all"],
     ["public.xml", "all"]
   ],
 
