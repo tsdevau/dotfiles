@@ -91,24 +91,24 @@
       { "name": "1password-cli", "greedy": true },
       { "name": "antigravity" },
       { "name": "affinity" },
-      // { "name": "alt-tab" }, // REPLACED BY Vorssaint
+      // { "name": "alt-tab" }, // REPLACED by Vorssaint
       { "name": "bazecor", "greedy": true },
       { "name": "claude" },
       { "name": "clop" }, // Image, video, audio optimisation
       { "name": "discord" },
       // { "name": "display-pilot" }, // Causes F-key conflicts for app shortcuts with brightness.
-      // { "name": "dropzone" }, // REPLACED BY Vorssaint
+      // { "name": "dropzone" }, // REPLACED by Vorssaint
       // { "name": "forel" }, // Folder sorting app like Hazel
       { "name": "66HEX/frame/frame" }, // GUI app for FFmpeg functions.
       { "name": "ghostty", "greedy": true },
       { "name": "google-chrome" },
       { "name": "google-gemini" },
       { "name": "grok-build-app" },
-      // { "name": "hammerspoon" }, // REPLACED BY Vorssaint
+      // { "name": "hammerspoon" }, // REPLACED by Vorssaint
       { "name": "iina" },
       { "name": "insta360-link-controller" },
       { "name": "jump-desktop" },
-      { "name": "keyboard-maestro" },
+      // { "name": "keyboard-maestro" }, // REPLACED by Raycast and Vorssaint
       { "name": "kitty", "greedy": true },
       { "name": "microsoft-auto-update" },
       { "name": "microsoft-office" },
