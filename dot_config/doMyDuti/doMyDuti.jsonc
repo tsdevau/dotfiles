@@ -291,18 +291,19 @@
     // ============================================
     // Markup & Documentation
     // ============================================
-    [".md", "all"],
+    [".adoc", "all"],
+    [".asciidoc", "all"],
+    [".latex", "all"],
+    [".ltx", "all"],
     [".markdown", "all"],
+    [".md", "all"],
+    [".mdc", "all"],
     [".mdown", "all"],
     [".mkd", "all"],
     [".mkdn", "all"],
+    [".org", "all"],
     [".rst", "all"],
     [".tex", "all"],
-    [".latex", "all"],
-    [".ltx", "all"],
-    [".org", "all"],
-    [".adoc", "all"],
-    [".asciidoc", "all"],
 
     // ============================================
     // Database & SQL
