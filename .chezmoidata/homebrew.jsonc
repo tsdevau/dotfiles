@@ -16,7 +16,7 @@
       { "name": "cargo-all-features" },
       { "name": "chezmoi" },
       { "name": "curl" },
-      { "name": "dotnet@8" },
+      { "name": "dotnet@10" },
       { "name": "dprint" },
       { "name": "duti" },
       { "name": "esbuild" },
