@@ -45,6 +45,7 @@
       { "name": "luajit" },
       { "name": "markdown-oxide" },
       { "name": "mas" },
+      { "name": "mole" },
       { "name": "node" },
       // { "name": "ollama" },
       { "name": "opencode" },
