@@ -9,7 +9,8 @@
 		"isStandardView": false,
 		"isStandardViewSuperkeys": false,
 		"autoUpdate": true,
-		"version": "1.13.0"
+		"version": "1.14.0",
+		"runInBackground": true
 	},
 	"neurons": [
 		{
@@ -647,10 +648,10 @@
 						119,
 						120,
 						121,
-						122
+						122,
+						123
 					],
 					"ledsRight": [
-						123,
 						124,
 						125,
 						126,
@@ -702,10 +703,14 @@
 						172,
 						173,
 						174,
-						175
+						175,
+						176,
+						177
 					]
 				},
 				"RGBWMode": true,
+				"hasRF": true,
+				"sides": 2,
 				"components": {},
 				"instructions": {
 					"en": {
@@ -719,21 +724,36 @@
 	],
 	"capabilities": {
 		"sk20": true,
-		"lens": false,
-		"combos": false,
-		"autoshift": false,
-		"capsword": false
+		"lens": true,
+		"combos": true,
+		"autoshift": true,
+		"capsword": true
 	},
 	"lens": {
-		"enabled": false,
+		"enabled": true,
 		"opacity": 0.85,
 		"showUnderglow": false,
-		"layout": "us",
+		"layout": "en-US",
 		"layerNames": [],
 		"overlayMode": true,
-		"overlayAutoShow": true,
+		"overlayAutoShow": false,
 		"overlayAutoShowDuration": 3000,
 		"resizeMode": false,
-		"migratedFromStandalone": true
+		"keyboards": {
+			"Defy": {
+				"backupFolder": "/Users/tpstech/.config/dygma/Backups",
+				"neuronID": "2430607b8b4089c5",
+				"product": "Defy",
+				"keyboardType": "wireless"
+			}
+		},
+		"migratedFromStandalone": true,
+		"overlayBounds": {
+			"x": 266,
+			"y": 223,
+			"width": 1197,
+			"height": 560
+		},
+		"overlayShown": false
 	}
 }
