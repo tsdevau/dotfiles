@@ -13,15 +13,8 @@ log_header "Homebrew Bundle Installation"
 BREWFILE="${HOME}/.config/homebrew/Brewfile"
 
 # Verify that Homebrew is installed
-if ! command -v brew &>/dev/null; then
-  log_warn "Homebrew is not installed. Installing Homebrew..."
-  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-  if [[ $(uname -m) == 'arm64' ]]; then
-    eval "$(/opt/homebrew/bin/brew shellenv)"
-  else
-    eval "$(/usr/local/bin/brew shellenv)"
-  fi
-fi
+# Load it first if it is installed but not yet on PATH (a fresh machine).
+{{ includeTemplate "install-homebrew.sh" }}
 
 # Check if the Brewfile exists
 if [ ! -f "$BREWFILE" ]; then
