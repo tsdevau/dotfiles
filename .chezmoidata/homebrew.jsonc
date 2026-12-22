@@ -113,6 +113,7 @@
       { "name": "jump-desktop" },
       // { "name": "keyboard-maestro" }, // REPLACED by Raycast and Vorssaint
       { "name": "kitty", "greedy": true, "mediaServer": true },
+      { "name": "losslesscut" },
       { "name": "microsoft-auto-update" },
       { "name": "microsoft-office" },
       { "name": "orbstack", "greedy": true, "mediaServer": true },
