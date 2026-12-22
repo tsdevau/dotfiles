@@ -1,18 +1,31 @@
+{{- $mediaServer := eq (includeTemplate "isMediaServer" .) "true" -}}
 # Homebrew hash: {{ include ".chezmoidata/homebrew.jsonc" | sha256sum }}
 # MAS Apps hash: {{ include ".chezmoidata/mas.jsonc" | sha256sum }}
 
-{{- range .homebrew.taps }}
-tap {{ . | quote }}, trusted: true
+{{- range $tap := .homebrew.taps }}
+{{- $used := not $mediaServer }}
+{{- range concat $.homebrew.formulae $.homebrew.casks }}
+{{- if and (dig "mediaServer" false .) (hasPrefix (printf "%s/" $tap) .name) }}{{ $used = true }}{{ end }}
+{{- end }}
+{{- if $used }}
+tap {{ $tap | quote }}, trusted: true
+{{- end }}
 {{- end }}
 
 {{- range .homebrew.formulae }}
+{{- if or (not $mediaServer) (dig "mediaServer" false .) }}
 brew {{ .name | quote }}{{ if hasKey . "os" }} if OS.{{- .os -}}?{{ end }}{{ if and (hasKey . "restart_service") .restart_service (not (hasPrefix (env "HOME") "/Volumes/")) }}, restart_service: :changed{{ end }}{{ if and (hasKey . "head") .head }}, args: ["HEAD"]{{ end }}
+{{- end }}
 {{- end }}
 
 {{- range .homebrew.casks }}
+{{- if or (not $mediaServer) (dig "mediaServer" false .) }}
 cask {{ .name | quote }}{{ if hasKey . "os" }} if OS.{{- .os -}}?{{ end }}{{ if and (hasKey . "greedy") .greedy }}, greedy: true{{ end }}
+{{- end }}
 {{- end }}
 
 {{- range .mas.apps }}
+{{- if or (not $mediaServer) (dig "mediaServer" false .) }}
 mas {{ .name | quote }}, id: {{ .id }}
+{{- end }}
 {{- end }}
