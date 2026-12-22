@@ -120,7 +120,7 @@
       { "name": "synology-drive" },
       { "name": "tableplus", "greedy": true },
       { "name": "telegram" },
-      { "name": "vorssaint" }, // Multiiple tools, window snapping, app switcher, system monitor, per-app audio mixer, clipboard history, etc.
+      { "name": "vorssaint", "mediaServer": true }, // Multiiple tools, window snapping, app switcher, system monitor, per-app audio mixer, clipboard history, etc.
       { "name": "whatsapp" },
       { "name": "wezterm", "greedy": true, "mediaServer": true },
       { "name": "zerotier-one", "greedy": true },
