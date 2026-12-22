@@ -4,7 +4,9 @@ email = {{ .user.email }}
 {{- if .user.githubUsername }}
 username = {{ .user.githubUsername }}
 {{- end }}
+{{- if ne (includeTemplate "isMediaServer" .) "true" }}
 signingkey = {{ onepasswordRead "op://tsdevau/ocxipduumpxlza7jozld45zmsu/signing-key" }}
+{{- end }}
 
 [core]
 editor = {{ .editors.gui }} --wait

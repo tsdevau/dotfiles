@@ -5,3 +5,9 @@
 assets/
 LICENSE
 README.md
+
+{{ if eq (includeTemplate "isMediaServer" .) "true" -}}
+# These files are nothing but secrets, so they stay off the media server.
+.config/env/rfapps.sh
+.config/wrangler
+{{- end }}
