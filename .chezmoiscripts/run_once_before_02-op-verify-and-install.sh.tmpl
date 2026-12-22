@@ -1,0 +1,41 @@
+#!/usr/bin/env bash
+# Runs before any files are written, because templates read secrets with op.
+
+{{ includeTemplate "script-logging.sh" }}
+
+log_header "1Password CLI Check"
+
+# Verify that Homebrew is installed
+# Load it first if it is installed but not yet on PATH (a fresh machine).
+{{ includeTemplate "install-homebrew.sh" }}
+
+# Check if the 1Password app is installed, by bundle ID.
+# The /Applications check covers Spotlight not having indexed it yet.
+log_info "Checking for 1Password app..."
+if [[ -n "$(mdfind "kMDItemCFBundleIdentifier == 'com.1password.1password'" 2>/dev/null)" || -d "/Applications/1Password.app" ]]; then
+  log_success "1Password app is already installed"
+else
+  log_info "Installing 1Password app..."
+  if ! brew install --cask 1password; then
+    log_error "1Password app installation failed."
+    exit 1
+  fi
+  log_success "1Password app installed"
+  log_note "Open 1Password, sign in and turn on Settings > Developer > Integrate with 1Password CLI."
+fi
+
+# Check if the 1Password CLI is installed
+log_info "Checking for 1Password CLI..."
+if command -v op &>/dev/null; then
+  log_success "1Password CLI is already installed"
+else
+  log_info "Installing 1Password CLI..."
+  if ! brew install --cask 1password-cli; then
+    log_error "1Password CLI installation failed."
+    exit 1
+  fi
+  log_success "1Password CLI installed"
+  log_note "Sign in to 1Password before secrets can be read. If apply stops, sign in and run it again."
+fi
+
+log_done "1Password CLI Check Complete"
