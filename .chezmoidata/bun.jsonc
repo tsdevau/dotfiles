@@ -1,10 +1,11 @@
 {
   "bun": {
+    // @type { name: <string>, mediaServer?: <boolean> }[]
     "packages": [
       // Keep formatted as single item per line
-      "@cspell/dict-en-au",
-      "tsx",
-      "wrangler"
+      { "name": "@cspell/dict-en-au", "mediaServer": true },
+      { "name": "tsx", "mediaServer": true },
+      { "name": "wrangler", "mediaServer": false }
     ]
   }
 }

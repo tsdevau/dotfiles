@@ -37,7 +37,9 @@ fi
 # bun packages hash: {{ include ".chezmoidata/bun.jsonc" | sha256sum }}
 if command -v bun >/dev/null 2>&1; then
   log_info "Installing global bun packages..."
-  bun install -g {{ .bun.packages | join " " }}
+  bun install -g
+  {{- $mediaServer := eq (includeTemplate "isMediaServer" .) "true" }}
+  {{- range .bun.packages }}{{ if or (not $mediaServer) (dig "mediaServer" false .) }} {{ .name }}{{ end }}{{ end }}
   log_success "Global bun packages installed"
 fi
 
