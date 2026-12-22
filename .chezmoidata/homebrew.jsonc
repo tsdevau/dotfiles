@@ -11,7 +11,7 @@
     "formulae": [
       { "name": "bash-language-server", "mediaServer": true },
       { "name": "bat", "mediaServer": true },
-      { "name": "borders", "restart_service": true, "mediaServer": true },
+      { "name": "FelixKratz/formulae/borders", "restart_service": true, "mediaServer": true },
       { "name": "bun", "mediaServer": true },
       { "name": "cargo-all-features" },
       { "name": "chezmoi", "mediaServer": true },
