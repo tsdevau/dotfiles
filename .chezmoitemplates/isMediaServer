@@ -1,0 +1,1 @@
+{{- dig .chezmoi.hostname "mediaServer" false .machines -}}

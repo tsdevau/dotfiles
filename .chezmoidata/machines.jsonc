@@ -1,0 +1,6 @@
+{
+  // The one place machines are identified, by hostname. Anything not listed is a full workstation.
+  "machines": {
+    "mac-mini-media-server": { "mediaServer": true, "hostname": "mac-mini-media-server", "userName": "m4media" }
+  }
+}
