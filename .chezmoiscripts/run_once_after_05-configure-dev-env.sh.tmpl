@@ -43,6 +43,7 @@ if command -v bun >/dev/null 2>&1; then
   log_success "Global bun packages installed"
 fi
 
+{{ if ne (includeTemplate "isMediaServer" .) "true" -}}
 # Set up Rust environment
 # rust hash: {{ include ".chezmoidata/rust.jsonc" | sha256sum }}
 if command -v rustc >/dev/null 2>&1; then
@@ -75,4 +76,5 @@ if command -v rustc >/dev/null 2>&1; then
   log_success "Rust environment configured"
 fi
 
+{{ end -}}
 log_done "Development Environment Setup Complete"
