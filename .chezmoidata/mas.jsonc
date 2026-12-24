@@ -11,7 +11,7 @@
       // { "name": "MacroFactor Workouts - Tracker", "id": 6737156524, "mediaServer": false },
       // { name: "ServiceM8", id: 1585087725, "mediaServer": false },
       // { name: "Speedtest", id: 1153157709, "mediaServer": false },
-      { "name": "Xcode", "id": 497799835, "mediaServer": false }
+      { "name": "Xcode", "id": 497799835, "mediaServer": true }
     ]
   }
 }
